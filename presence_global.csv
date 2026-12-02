@@ -1,0 +1,17 @@
+Attribute,Dimension,Test,Statistic,df,p_value,Effect_size,n,p_corrected
+task_type,Problem Understanding and Comprehension,Presence (Chi-square),49.951946373768,7,1.4762037201609831e-08,0.2104367848126287,1128,2.361925952257573e-07
+task_type,Implementation and Verification Support,Presence (Chi-square),19.154044087636393,7,0.00771823269366219,0.130309383924124,1128,0.12349172309859505
+task_type,Solution Design and Approach,Presence (Chi-square),48.49953695309401,7,2.8432724232783724e-08,0.20735487309955603,1128,4.549235877245396e-07
+task_type,Project Environment and Knowledge Foundation,Presence (Chi-square),64.43395112037248,7,1.953952319938583e-11,0.23900271356729152,1128,3.1263237119017326e-10
+priority,Problem Understanding and Comprehension,Presence (Chi-square),2.997530454365468,1,0.08339153965852482,0.1079978824977145,257,1.0
+priority,Implementation and Verification Support,Presence (Chi-square),0.31355135438357135,1,0.5755090648905853,0.03492913082916353,257,1.0
+priority,Solution Design and Approach,Presence (Chi-square),2.1483330909244183,1,0.14272477173769377,0.09142905844058752,257,1.0
+priority,Project Environment and Knowledge Foundation,Presence (Chi-square),0.043206233423750844,1,0.8353374299544907,0.012966018655745166,257,1.0
+difficulty,Problem Understanding and Comprehension,Presence (Chi-square),0.32392334168185277,1,0.569259345154867,0.013381408802431261,1809,1.0
+difficulty,Implementation and Verification Support,Presence (Chi-square),0.0879519764475945,1,0.7667971197703392,0.0069727407502146515,1809,1.0
+difficulty,Solution Design and Approach,Presence (Chi-square),1.9106478607484996,1,0.16689131100156424,0.032499078192042674,1809,1.0
+difficulty,Project Environment and Knowledge Foundation,Presence (Chi-square),0.13232393244758622,1,0.7160345709889734,0.00855263456568465,1809,1.0
+domain,Problem Understanding and Comprehension,Presence (Chi-square),40.982758977056406,8,2.100135074075517e-06,0.1825357944116969,1230,3.3602161185208275e-05
+domain,Implementation and Verification Support,Presence (Chi-square),98.72741646726777,8,7.768477218276365e-18,0.2833128875462802,1230,1.2429563549242183e-16
+domain,Solution Design and Approach,Presence (Chi-square),57.4863584505608,8,1.4471379944988773e-09,0.21618713372694923,1230,2.3154207911982037e-08
+domain,Project Environment and Knowledge Foundation,Presence (Chi-square),37.55015316030607,8,9.114263444609817e-06,0.17472429655067118,1230,0.00014582821511375708

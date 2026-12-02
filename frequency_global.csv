@@ -1,0 +1,17 @@
+Attribute,Dimension,Test,Statistic,df,p_value,n,p_corrected
+task_type,Problem Understanding and Comprehension,Frequency (Kruskal-Wallis),85.25492967316731,7,1.1624701693453515e-15,1128,1.8599522709525623e-14
+task_type,Implementation and Verification Support,Frequency (Kruskal-Wallis),21.685683166166303,7,0.002877392971910918,1128,0.04603828755057469
+task_type,Solution Design and Approach,Frequency (Kruskal-Wallis),54.447465714155115,7,1.9181202520662034e-09,1128,3.0689924033059254e-08
+task_type,Project Environment and Knowledge Foundation,Frequency (Kruskal-Wallis),66.71549811290784,7,6.7935230958710194e-12,1128,1.0869636953393631e-10
+priority,Problem Understanding and Comprehension,Frequency (Mann-Whitney U),6886.5,1,0.025744379579568266,257,0.41191007327309226
+priority,Implementation and Verification Support,Frequency (Mann-Whitney U),8483.0,1,0.5566765005103481,257,1.0
+priority,Solution Design and Approach,Frequency (Mann-Whitney U),9021.0,1,0.10304256713033658,257,1.0
+priority,Project Environment and Knowledge Foundation,Frequency (Mann-Whitney U),8195.5,1,0.9318937060820659,257,1.0
+difficulty,Problem Understanding and Comprehension,Frequency (Mann-Whitney U),19236.0,1,0.36542668067845785,1809,1.0
+difficulty,Implementation and Verification Support,Frequency (Mann-Whitney U),21883.0,1,0.8469329495671367,1809,1.0
+difficulty,Solution Design and Approach,Frequency (Mann-Whitney U),16907.5,1,0.04368719526805402,1809,0.6989951242888643
+difficulty,Project Environment and Knowledge Foundation,Frequency (Mann-Whitney U),19944.5,1,0.4926551431235665,1809,1.0
+domain,Problem Understanding and Comprehension,Frequency (Kruskal-Wallis),85.98956724604663,8,3.0223017981920546e-15,1230,4.835682877107287e-14
+domain,Implementation and Verification Support,Frequency (Kruskal-Wallis),99.08129783713821,8,6.57744491530183e-18,1230,1.0523911864482928e-16
+domain,Solution Design and Approach,Frequency (Kruskal-Wallis),63.72506550490523,8,8.619039255652397e-11,1230,1.3790462809043835e-09
+domain,Project Environment and Knowledge Foundation,Frequency (Kruskal-Wallis),39.55777881693139,8,3.8721886981760366e-06,1230,6.195501917081659e-05

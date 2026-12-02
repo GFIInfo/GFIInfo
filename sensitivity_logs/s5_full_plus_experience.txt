@@ -1,0 +1,52 @@
+CMD: C:\Users\think\AppData\Local\Programs\Python\Python37\python.exe prediction.py --success gfi_iss_data_v2.xlsx --failure rq3/gfi_fail_data_v2.xlsx --dim_col data_dimensions --output_csv sensitivity_csvs\s5_full_plus_experience --include_experience
+
+
+=== RQ3 run ===
+    dim_col=data_dimensions use_density=False density_window=full
+    thread_length=False (use_pr=False), experience=True
+    restrict_success_issue_comment=False
+    tertile=False  interaction=False
+    success=1790, failure=1248
+[features] dim=data_dimensions (4), label=37, thread_len=off, experience=on
+[features] X shape=(3038, 44), positives=1790/3038
+
+=== Standard logistic (dimension ORs) ===
+Dimension                                                OR                 95% CI           p           q
+dim_PU                                                0.196         [0.147, 0.262]    1.15e-28    2.54e-27
+dim_SD                                                0.736         [0.594, 0.912]    5.13e-03    2.82e-02
+dim_IV                                                0.685         [0.538, 0.872]    2.15e-03    1.35e-02
+dim_PE                                                1.572         [1.219, 2.027]    4.94e-04    4.15e-03
+
+=== Firth logistic (dimension ORs) ===
+Dimension                                                OR                 95% CI           p
+dim_PU                                                0.203         [0.153, 0.270]    0.00e+00
+dim_SD                                                0.741         [0.599, 0.916]    5.73e-03
+dim_IV                                                0.695         [0.547, 0.883]    2.85e-03
+dim_PE                                                1.556         [1.209, 2.002]    5.89e-04
+
+AIC null=4116.35, full=2408.33, McFadden R2=0.4365, HL chi2=117.49 (p=0.000)
+[csv] outputs written to sensitivity_csvs\s5_full_plus_experience/
+
+=== Classifier CV (10-fold) ===
+  random_forest          F1=0.869  AUC=0.912
+  xgboost                F1=0.867  AUC=0.918
+  logistic_regression    F1=0.866  AUC=0.903
+  mlp                    F1=0.860  AUC=0.901
+  knn                    F1=0.836  AUC=0.873
+
+=== Feature importance (RF) ===
+  commit_count_log                                   0.5317
+  dim_PU                                             0.1076
+  account_age_years                                  0.0740
+  contributed_repos_count                            0.0714
+  dim_PE                                             0.0436
+  issue_type::Testing                                0.0183
+  dim_SD                                             0.0138
+  technology::JavaScript/TypeScript                  0.0136
+  dim_IV                                             0.0110
+  issue_type::Bug Report                             0.0098
+  issue_type::Documentation                          0.0096
+  technology::Platform/Infrastructure                0.0094
+  technology::Frontend                               0.0072
+  priority::Low Priority/Long-term                   0.0067
+  technology::Data Science                           0.0060

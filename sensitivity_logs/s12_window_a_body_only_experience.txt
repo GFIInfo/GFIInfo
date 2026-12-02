@@ -1,0 +1,52 @@
+CMD: C:\Users\think\AppData\Local\Programs\Python\Python37\python.exe prediction.py --success gfi_iss_data_v2.xlsx --failure rq3/gfi_fail_data_v2.xlsx --dim_col body_dimensions --output_csv sensitivity_csvs\s12_window_a_body_only_experience --include_experience
+
+
+=== RQ3 run ===
+    dim_col=body_dimensions use_density=False density_window=full
+    thread_length=False (use_pr=False), experience=True
+    restrict_success_issue_comment=False
+    tertile=False  interaction=False
+    success=1790, failure=1248
+[features] dim=body_dimensions (4), label=37, thread_len=off, experience=on
+[features] X shape=(3038, 44), positives=1790/3038
+
+=== Standard logistic (dimension ORs) ===
+Dimension                                                OR                 95% CI           p           q
+dim_PU                                                0.190         [0.150, 0.242]    9.65e-42    2.12e-40
+dim_SD                                                0.583         [0.440, 0.773]    1.79e-04    1.31e-03
+dim_IV                                                1.399         [1.106, 1.770]    5.17e-03    2.84e-02
+dim_PE                                                0.447         [0.304, 0.657]    4.21e-05    3.71e-04
+
+=== Firth logistic (dimension ORs) ===
+Dimension                                                OR                 95% CI           p
+dim_PU                                                0.198         [0.156, 0.251]    0.00e+00
+dim_SD                                                0.592         [0.447, 0.782]    2.32e-04
+dim_IV                                                1.394         [1.104, 1.761]    5.18e-03
+dim_PE                                                0.452         [0.308, 0.662]    4.50e-05
+
+AIC null=4116.35, full=2347.03, McFadden R2=0.4514, HL chi2=94.02 (p=0.000)
+[csv] outputs written to sensitivity_csvs\s12_window_a_body_only_experience/
+
+=== Classifier CV (10-fold) ===
+  random_forest          F1=0.869  AUC=0.914
+  xgboost                F1=0.875  AUC=0.921
+  logistic_regression    F1=0.865  AUC=0.907
+  mlp                    F1=0.862  AUC=0.905
+  knn                    F1=0.839  AUC=0.872
+
+=== Feature importance (RF) ===
+  commit_count_log                                   0.5149
+  dim_PU                                             0.1463
+  account_age_years                                  0.0793
+  contributed_repos_count                            0.0684
+  dim_IV                                             0.0237
+  issue_type::Testing                                0.0193
+  dim_SD                                             0.0128
+  technology::JavaScript/TypeScript                  0.0125
+  technology::Platform/Infrastructure                0.0113
+  issue_type::Bug Report                             0.0110
+  technology::Frontend                               0.0074
+  dim_PE                                             0.0073
+  priority::Low Priority/Long-term                   0.0067
+  technology::Python                                 0.0065
+  issue_type::Documentation                          0.0064

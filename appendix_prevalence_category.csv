@@ -1,0 +1,13 @@
+dimension,category,success_n,success_pct,failure_n,failure_pct,diff_pp
+Problem Understanding and Comprehension,Problem Reproduction and Validation,424,23.7,563,45.1,-21.4
+Problem Understanding and Comprehension,Context and Root Cause Analysis,527,29.4,528,42.3,-12.9
+Problem Understanding and Comprehension,Expected Behavior and Scope,620,34.6,873,70.0,-35.4
+Solution Design and Approach,Solution Strategy Guidance,286,16.0,404,32.4,-16.4
+Solution Design and Approach,Implementation Reference and Planning,332,18.5,314,25.2,-6.7
+Solution Design and Approach,Solution Validation and Approval,289,16.1,9,0.7,15.4
+Implementation and Verification Support,Technical Implementation Guidance,1214,67.8,775,62.1,5.7
+Implementation and Verification Support,Testing and Verification,339,18.9,264,21.2,-2.3
+Project Environment and Knowledge Foundation,Quality and Standards,101,5.6,26,2.1,3.5
+Project Environment and Knowledge Foundation,Documentation and References,200,11.2,130,10.4,0.8
+Project Environment and Knowledge Foundation,Workflow and Process Support,361,20.2,34,2.7,17.5
+Project Environment and Knowledge Foundation,Environment and Tool Setup,94,5.3,25,2.0,3.3

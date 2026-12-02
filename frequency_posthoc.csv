@@ -1,0 +1,257 @@
+Group1,Group2,z,p_uncorrected,cliffs_delta,p_corrected,Attribute,Dimension
+Data Processing,Data Science,-4.796024989851322,1.6184509863403918e-06,-0.33464663875892636,5.82642355082541e-05,domain,Implementation and Verification Support
+Data Processing,Platform/Infrastructure,-5.618258093543459,1.928922177540926e-08,-0.33904355866036573,6.944119839147334e-07,domain,Implementation and Verification Support
+Data Processing,JavaScript/TypeScript,-6.204444788552309,5.489033672034793e-10,-0.47862511744440966,1.9760521219325256e-08,domain,Implementation and Verification Support
+Data Processing,Frontend,-3.8815166878697984,0.00010380702716616952,-0.2476758512544803,0.0037370529779821027,domain,Implementation and Verification Support
+Data Processing,Game Module,0.6872832165292536,0.4919042730488803,0.039746543778801845,1.0,domain,Implementation and Verification Support
+Data Processing,C++,-0.45886319582463486,0.6463324096738821,-0.10195852534562212,1.0,domain,Implementation and Verification Support
+Data Processing,Backend,-2.6844959400323014,0.007263926555104883,-0.2274445564516129,0.2615013559837758,domain,Implementation and Verification Support
+Data Processing,Python,-3.670925579832393,0.00024167370601269056,-0.3258797653958944,0.00870025341645686,domain,Implementation and Verification Support
+Data Science,Platform/Infrastructure,0.048245514593301224,0.9615205769979274,0.007560655418874897,1.0,domain,Implementation and Verification Support
+Data Science,JavaScript/TypeScript,-1.7180474702984585,0.08578795704771358,-0.1159860668494775,1.0,domain,Implementation and Verification Support
+Data Science,Frontend,1.7459300547611476,0.08082310664187298,0.10726781170483461,1.0,domain,Implementation and Verification Support
+Data Science,Game Module,5.512428844720245,3.539152904075138e-08,0.3856173512662062,1.2740950454670497e-06,domain,Implementation and Verification Support
+Data Science,C++,1.6769676013647814,0.0935488174663135,0.27208287895310795,1.0,domain,Implementation and Verification Support
+Data Science,Backend,1.2309049566293409,0.21835841356482133,0.1024570610687023,1.0,domain,Implementation and Verification Support
+Data Science,Python,0.27540757388642256,0.7830031258821943,0.0260235947258848,1.0,domain,Implementation and Verification Support
+Platform/Infrastructure,JavaScript/TypeScript,-2.0367199370404854,0.04167811544294642,-0.12726485684249583,1.0,domain,Implementation and Verification Support
+Platform/Infrastructure,Frontend,2.1935912694065554,0.02826480663018538,0.10641144727530077,1.0,domain,Implementation and Verification Support
+Platform/Infrastructure,Game Module,6.474890673028965,9.488054786288558e-11,0.3934637549287231,3.415699723063881e-09,domain,Implementation and Verification Support
+Platform/Infrastructure,C++,1.7078682001240717,0.08766080088064543,0.27934485896269334,1.0,domain,Implementation and Verification Support
+Platform/Infrastructure,Backend,1.3321644921488012,0.18280614173801624,0.09882563694267515,1.0,domain,Implementation and Verification Support
+Platform/Infrastructure,Python,0.26994769489288345,0.7872004935314496,0.02306504535803899,1.0,domain,Implementation and Verification Support
+JavaScript/TypeScript,Frontend,3.573288530835415,0.00035252595295420797,0.24501078748651564,0.012690934306351487,domain,Implementation and Verification Support
+JavaScript/TypeScript,Game Module,6.881388408625149,5.927258683868786e-12,0.5410695022345507,2.1338131261927629e-10,domain,Implementation and Verification Support
+JavaScript/TypeScript,C++,2.4496727855015292,0.014298608815370262,0.4348127600554785,0.5147499173533294,domain,Implementation and Verification Support
+JavaScript/TypeScript,Backend,2.6008896384676046,0.009298236116072278,0.22618325242718446,0.334736500178602,domain,Implementation and Verification Support
+JavaScript/TypeScript,Python,1.698610289763945,0.0893926363891493,0.15784054133568698,1.0,domain,Implementation and Verification Support
+Frontend,Game Module,4.717168978039767,2.391490574238375e-06,0.29836309523809523,8.609366067258151e-05,domain,Implementation and Verification Support
+Frontend,C++,1.0506294691311464,0.2934288009679471,0.16865079365079366,1.0,domain,Implementation and Verification Support
+Frontend,Backend,0.02698522195435758,0.978471520912138,0.004611545138888889,1.0,domain,Implementation and Verification Support
+Frontend,Python,-1.0436174461796313,0.29666241794361903,-0.08312289562289563,1.0,domain,Implementation and Verification Support
+Game Module,C++,-0.7678323719017986,0.44258677958310866,-0.15022675736961452,1.0,domain,Implementation and Verification Support
+Game Module,Backend,-3.258158642744458,0.0011213769808087193,-0.27331349206349204,0.040369571309113894,domain,Implementation and Verification Support
+Game Module,Python,-4.253246337951269,2.1069357946101874e-05,-0.3777056277056277,0.0007584968860596675,domain,Implementation and Verification Support
+C++,Backend,-0.9619004525453976,0.33609961123523346,-0.15066964285714285,1.0,domain,Implementation and Verification Support
+C++,Python,-1.4612234374887652,0.14395413304543503,-0.2532467532467532,1.0,domain,Implementation and Verification Support
+Backend,Python,-0.833086844659709,0.40479575236870824,-0.08404356060606061,1.0,domain,Implementation and Verification Support
+Data Processing,Data Science,3.0813959538835616,0.002060324684628023,0.22820733809406551,0.07417168864660884,domain,Problem Understanding and Comprehension
+Data Processing,Platform/Infrastructure,5.734262427139985,9.793759359055798e-09,0.34859769878775426,3.5257533692600873e-07,domain,Problem Understanding and Comprehension
+Data Processing,JavaScript/TypeScript,5.287316047311059,1.241240792371201e-07,0.41301284058878796,4.468466852536324e-06,domain,Problem Understanding and Comprehension
+Data Processing,Frontend,4.274232653728804,1.9179668478974676e-05,0.2662410394265233,0.0006904680652430883,domain,Problem Understanding and Comprehension
+Data Processing,Game Module,-0.7374176637027253,0.4608683969822467,-0.06861239119303636,1.0,domain,Problem Understanding and Comprehension
+Data Processing,C++,0.48035146842269716,0.6309774972034783,0.04838709677419355,1.0,domain,Problem Understanding and Comprehension
+Data Processing,Backend,3.465184508743393,0.0005298678159799675,0.32056451612903225,0.01907524137527883,domain,Problem Understanding and Comprehension
+Data Processing,Python,3.6558989100296264,0.00025628234040642184,0.3326001955034213,0.009226164254631186,domain,Problem Understanding and Comprehension
+Data Science,Platform/Infrastructure,2.1354945531298335,0.03272063463616304,0.13050031604025866,1.0,domain,Problem Understanding and Comprehension
+Data Science,JavaScript/TypeScript,2.4209176226545894,0.015481385113821133,0.18839398206477434,0.5573298640975608,domain,Problem Understanding and Comprehension
+Data Science,Frontend,0.6928697574761764,0.48839129020431304,0.04285941475826972,1.0,domain,Problem Understanding and Comprehension
+Data Science,Game Module,-3.8415893886187478,0.00012224020342710418,-0.28419968496304376,0.00440064732337575,domain,Problem Understanding and Comprehension
+Data Science,C++,-0.8913925599151225,0.37271860775615595,-0.14940021810250817,1.0,domain,Problem Understanding and Comprehension
+Data Science,Backend,0.9656293721714878,0.33422967234707546,0.08742843511450382,1.0,domain,Problem Understanding and Comprehension
+Data Science,Python,1.132631996356701,0.2573688261543179,0.10108720795743696,1.0,domain,Problem Understanding and Comprehension
+Platform/Infrastructure,JavaScript/TypeScript,0.8515789552599279,0.3944478240374871,0.05104817265475233,1.0,domain,Problem Understanding and Comprehension
+Platform/Infrastructure,Frontend,-1.8273993530282966,0.0676397465557208,-0.08694930997876858,1.0,domain,Problem Understanding and Comprehension
+Platform/Infrastructure,Game Module,-6.651696625438016,2.8973268229037785e-11,-0.3949297341017086,1.0430376562453603e-09,domain,Problem Understanding and Comprehension
+Platform/Infrastructure,C++,-1.7307313977173941,0.0834996825230978,-0.25773430391264784,1.0,domain,Problem Understanding and Comprehension
+Platform/Infrastructure,Backend,-0.5457527623097556,0.5852358980929115,-0.049910429936305734,1.0,domain,Problem Understanding and Comprehension
+Platform/Infrastructure,Python,-0.3777177093747969,0.7056403105794375,-0.03536961976452422,1.0,domain,Problem Understanding and Comprehension
+JavaScript/TypeScript,Frontend,-2.1409052017600243,0.032281683585167364,-0.14199029126213591,1.0,domain,Problem Understanding and Comprehension
+JavaScript/TypeScript,Game Module,-6.008680526421988,1.8703927295860012e-09,-0.4577746956387733,6.733413826509604e-08,domain,Problem Understanding and Comprehension
+JavaScript/TypeScript,C++,-1.9991601015594234,0.045591033959140326,-0.3106796116504854,1.0,domain,Problem Understanding and Comprehension
+JavaScript/TypeScript,Backend,-1.077778316726622,0.28113269832934407,-0.10634101941747573,1.0,domain,Problem Understanding and Comprehension
+JavaScript/TypeScript,Python,-0.9376686737024044,0.34841470740248726,-0.09164460135333921,1.0,domain,Problem Understanding and Comprehension
+Frontend,Game Module,-5.171455311381671,2.3227782608437053e-07,-0.3185626102292769,8.362001739037339e-06,domain,Problem Understanding and Comprehension
+Frontend,C++,-1.1826185958912576,0.23696033921080195,-0.18377976190476192,1.0,domain,Problem Understanding and Comprehension
+Frontend,Backend,0.5372817815460127,0.5910729878941585,0.041666666666666664,1.0,domain,Problem Understanding and Comprehension
+Frontend,Python,0.7177488843096983,0.4729121358299564,0.05555555555555555,1.0,domain,Problem Understanding and Comprehension
+Game Module,C++,0.8118489980863258,0.4168782826582682,0.10317460317460317,1.0,domain,Problem Understanding and Comprehension
+Game Module,Backend,4.082280132957607,4.459599569606176e-05,0.373015873015873,0.0016054558450582235,domain,Problem Understanding and Comprehension
+Game Module,Python,4.279914638231815,1.8696500905024394e-05,0.38455988455988455,0.0006730740325808782,domain,Problem Understanding and Comprehension
+C++,Backend,1.348617914840435,0.1774597234068538,0.22767857142857142,1.0,domain,Problem Understanding and Comprehension
+C++,Python,1.432852177435483,0.1519000864092115,0.24025974025974026,1.0,domain,Problem Understanding and Comprehension
+Backend,Python,0.13510573974240886,0.8925282721323018,0.014204545454545454,1.0,domain,Problem Understanding and Comprehension
+Data Processing,Data Science,-0.8273324500007675,0.40804865605939833,-0.06390051711401133,1.0,domain,Project Environment and Knowledge Foundation
+Data Processing,Platform/Infrastructure,-2.7256260096041123,0.0064179673216482325,-0.16812204643517567,0.23104682357933637,domain,Project Environment and Knowledge Foundation
+Data Processing,JavaScript/TypeScript,-2.0908336996737784,0.03654297405815221,-0.15831506420294394,1.0,domain,Project Environment and Knowledge Foundation
+Data Processing,Frontend,-2.02408924180515,0.04296097034467805,-0.12595206093189965,1.0,domain,Project Environment and Knowledge Foundation
+Data Processing,Game Module,0.7062153945433056,0.48005419824189177,0.04800307219662058,1.0,domain,Project Environment and Knowledge Foundation
+Data Processing,C++,0.8971583876849574,0.36963440626712973,0.14170506912442396,1.0,domain,Project Environment and Knowledge Foundation
+Data Processing,Backend,-2.846130090713705,0.004425411169217908,-0.24092741935483872,0.15931480209184468,domain,Project Environment and Knowledge Foundation
+Data Processing,Python,-1.731999788555606,0.08327360008745455,-0.145405669599218,1.0,domain,Project Environment and Knowledge Foundation
+Data Science,Platform/Infrastructure,-1.7827737877496799,0.07462313431245504,-0.10983614528127583,1.0,domain,Project Environment and Knowledge Foundation
+Data Science,JavaScript/TypeScript,-1.32951480806205,0.18367818364839872,-0.10205291632698436,1.0,domain,Project Environment and Knowledge Foundation
+Data Science,Frontend,-1.0793622527322484,0.28042627130432485,-0.06644932145886344,1.0,domain,Project Environment and Knowledge Foundation
+Data Science,Game Module,1.546647947873906,0.12194816106785544,0.11523082515448928,1.0,domain,Project Environment and Knowledge Foundation
+Data Science,C++,1.2682543625940177,0.20470712905340105,0.21264994547437296,1.0,domain,Project Environment and Knowledge Foundation
+Data Science,Backend,-2.192683484939445,0.028330191440937735,-0.19274809160305342,1.0,domain,Project Environment and Knowledge Foundation
+Data Science,Python,-1.0615839153928721,0.2884246188992834,-0.09137173259310664,1.0,domain,Project Environment and Knowledge Foundation
+Platform/Infrastructure,JavaScript/TypeScript,0.09109732030337005,0.9274152618792306,0.0038958629645661986,1.0,domain,Project Environment and Knowledge Foundation
+Platform/Infrastructure,Frontend,0.8785455165733834,0.3796477480627052,0.04143444798301486,1.0,domain,Project Environment and Knowledge Foundation
+Platform/Infrastructure,Game Module,3.5883677515398715,0.0003327547096008132,0.22212112021029218,0.011979169545629276,domain,Project Environment and Knowledge Foundation
+Platform/Infrastructure,C++,1.9843576875905693,0.04721597943495648,0.3180163785259327,1.0,domain,Project Environment and Knowledge Foundation
+Platform/Infrastructure,Backend,-1.0862155420515658,0.27738364269397353,-0.09419785031847133,1.0,domain,Project Environment and Knowledge Foundation
+Platform/Infrastructure,Python,0.18598824463750427,0.8524539799108224,0.01013317892298784,1.0,domain,Project Environment and Knowledge Foundation
+JavaScript/TypeScript,Frontend,0.5342514057084543,0.5931676077917021,0.036003236245954695,1.0,domain,Project Environment and Knowledge Foundation
+JavaScript/TypeScript,Game Module,2.770911641839129,0.005589959339382666,0.21097241485591,0.201238536217776,domain,Project Environment and Knowledge Foundation
+JavaScript/TypeScript,C++,1.8665932754135381,0.06195840738050484,0.30374479889042993,1.0,domain,Project Environment and Knowledge Foundation
+JavaScript/TypeScript,Backend,-1.0009494854834757,0.3168512306242641,-0.09511529126213593,1.0,domain,Project Environment and Knowledge Foundation
+JavaScript/TypeScript,Python,0.09412538272425576,0.92500955739069,0.00617828773168579,1.0,domain,Project Environment and Knowledge Foundation
+Frontend,Game Module,2.8717712915481735,0.004081782588096328,0.17815806878306878,0.1469441731714678,domain,Project Environment and Knowledge Foundation
+Frontend,C++,1.7186318073987763,0.08568143615295876,0.27306547619047616,1.0,domain,Project Environment and Knowledge Foundation
+Frontend,Backend,-1.5967081559139695,0.1103307767863464,-0.1296657986111111,1.0,domain,Project Environment and Knowledge Foundation
+Frontend,Python,-0.3407053358732257,0.7333254213222942,-0.028040824915824915,1.0,domain,Project Environment and Knowledge Foundation
+Game Module,C++,0.5807815379266514,0.5613876994553246,0.0963718820861678,1.0,domain,Project Environment and Knowledge Foundation
+Game Module,Backend,-3.435833008868677,0.0005907349686340435,-0.2927827380952381,0.021266458870825566,domain,Project Environment and Knowledge Foundation
+Game Module,Python,-2.3247138330269244,0.02008726710937303,-0.1964886964886965,0.7231416159374291,domain,Project Environment and Knowledge Foundation
+C++,Backend,-2.342018030155176,0.019179788338434145,-0.3783482142857143,0.6904723801836292,domain,Project Environment and Knowledge Foundation
+C++,Python,-1.7565330494302303,0.0789974333765604,-0.2857142857142857,1.0,domain,Project Environment and Knowledge Foundation
+Backend,Python,0.9927344700342615,0.32083937198264767,0.09777462121212122,1.0,domain,Project Environment and Knowledge Foundation
+Data Processing,Data Science,-0.16742264513113944,0.8670375084037503,-0.013358778625954198,1.0,domain,Solution Design and Approach
+Data Processing,Platform/Infrastructure,0.3407405745354812,0.7332988905196849,0.018902814875693445,1.0,domain,Solution Design and Approach
+Data Processing,JavaScript/TypeScript,1.2362150826041178,0.21637862578253664,0.09497337926714688,1.0,domain,Solution Design and Approach
+Data Processing,Frontend,-3.3508927501467753,0.0008055149306656073,-0.2055331541218638,0.028998537503961863,domain,Solution Design and Approach
+Data Processing,Game Module,-0.7102351527522943,0.47755832529512454,-0.0528673835125448,1.0,domain,Solution Design and Approach
+Data Processing,C++,-1.1801639992789277,0.23793499440523602,-0.18548387096774194,1.0,domain,Solution Design and Approach
+Data Processing,Backend,-3.5029690555317994,0.00046010291116527213,-0.3082157258064516,0.016563704801949797,domain,Solution Design and Approach
+Data Processing,Python,-1.682901228629139,0.09239421372098189,-0.14882697947214077,1.0,domain,Solution Design and Approach
+Data Science,Platform/Infrastructure,0.5491385918750262,0.5829103427318574,0.03313560558175718,1.0,domain,Solution Design and Approach
+Data Science,JavaScript/TypeScript,1.4107681899304911,0.15831297690495916,0.10998295412436078,1.0,domain,Solution Design and Approach
+Data Science,Frontend,-3.216234606607399,0.0012988460455496398,-0.196485368956743,0.04675845763978703,domain,Solution Design and Approach
+Data Science,Game Module,-0.5518870819178371,0.5810257195041237,-0.04016721192293712,1.0,domain,Solution Design and Approach
+Data Science,C++,-1.1087733568060631,0.26752796694237757,-0.1777535441657579,1.0,domain,Solution Design and Approach
+Data Science,Backend,-3.397725698619826,0.000679485128168178,-0.30104961832061067,0.024461464614054407,domain,Solution Design and Approach
+Data Science,Python,-1.5597736113263303,0.11881338958388032,-0.13809854267869534,1.0,domain,Solution Design and Approach
+Platform/Infrastructure,JavaScript/TypeScript,1.1331457657443647,0.25715304503774217,0.07853565023808051,1.0,domain,Solution Design and Approach
+Platform/Infrastructure,Frontend,-4.85422573086365,1.2085800877859043e-06,-0.22962004600141542,4.3508883160292555e-05,domain,Solution Design and Approach
+Platform/Infrastructure,Game Module,-1.1946179269881851,0.23223634182704078,-0.0735011626731372,1.0,domain,Solution Design and Approach
+Platform/Infrastructure,C++,-1.3504502141214902,0.1768716130796757,-0.2085987261146497,1.0,domain,Solution Design and Approach
+Platform/Infrastructure,Backend,-4.194691626182763,2.7324306828946376e-05,-0.3346934713375796,0.0009836750458420696,domain,Solution Design and Approach
+Platform/Infrastructure,Python,-2.1605295677040224,0.03073169720580493,-0.1724088013896931,1.0,domain,Solution Design and Approach
+JavaScript/TypeScript,Frontend,-4.570437520755693,4.867070151348685e-06,-0.2981391585760518,0.00017521452544855265,domain,Solution Design and Approach
+JavaScript/TypeScript,Game Module,-1.9170265874464103,0.055234554007216774,-0.14925258129141625,1.0,domain,Solution Design and Approach
+JavaScript/TypeScript,C++,-1.7467300276081252,0.0806841791464401,-0.2725381414701803,1.0,domain,Solution Design and Approach
+JavaScript/TypeScript,Backend,-4.422833560099967,9.74147863619379e-06,-0.40003033980582525,0.00035069323090297644,domain,Solution Design and Approach
+JavaScript/TypeScript,Python,-2.67155792489594,0.007550004049664993,-0.245219182112386,0.27180014578793976,domain,Solution Design and Approach
+Frontend,Game Module,2.528520235893411,0.01145444831427489,0.15729717813051147,0.41236013931389603,domain,Solution Design and Approach
+Frontend,C++,0.09929543843030532,0.9209037001250164,0.00744047619047619,1.0,domain,Solution Design and Approach
+Frontend,Backend,-1.2970236497144412,0.19462304964943944,-0.10205078125,1.0,domain,Solution Design and Approach
+Frontend,Python,0.7583880357490338,0.44821871818102554,0.06418350168350169,1.0,domain,Solution Design and Approach
+Game Module,C++,-0.8622103631803342,0.38857176797725224,-0.14058956916099774,1.0,domain,Solution Design and Approach
+Game Module,Backend,-2.9271772785360466,0.0034205384612626677,-0.2619047619047619,0.12313938460545604,domain,Solution Design and Approach
+Game Module,Python,-1.096294390204464,0.2729499635757784,-0.09764309764309764,1.0,domain,Solution Design and Approach
+C++,Backend,-0.699594944318732,0.484180300764109,-0.10379464285714286,1.0,domain,Solution Design and Approach
+C++,Python,0.25937958552362184,0.795342379257233,0.05411255411255411,1.0,domain,Solution Design and Approach
+Backend,Python,1.6116496734382184,0.10703819486075017,0.16974431818181818,1.0,domain,Solution Design and Approach
+Documentation,Testing,-1.934888197975364,0.05300401677183464,-0.13060179257362356,1.0,task_type,Implementation and Verification Support
+Documentation,Enhancement,0.35650298800828806,0.7214639147930062,0.02433412355320039,1.0,task_type,Implementation and Verification Support
+Documentation,Refactor/Cleanup,-3.364315207056486,0.0007673385124937759,-0.2673922321809646,0.021485478349825726,task_type,Implementation and Verification Support
+Documentation,Build/CI,-1.4937877679660563,0.1352310996517745,-0.18120260021668472,1.0,task_type,Implementation and Verification Support
+Documentation,Bug Report,-0.39045064421461945,0.6962033449368445,-0.016593815768172253,1.0,task_type,Implementation and Verification Support
+Documentation,Discussion/Question,1.0845444067519503,0.2781234888876589,0.14116517285531371,1.0,task_type,Implementation and Verification Support
+Documentation,Feature Request,-0.5754131119277747,0.5650119384898842,-0.04062268346923647,1.0,task_type,Implementation and Verification Support
+Testing,Enhancement,1.8888042449217242,0.05891806378233566,0.15311531153115313,1.0,task_type,Implementation and Verification Support
+Testing,Refactor/Cleanup,-1.4718867483224625,0.14105146266403934,-0.130547903275176,1.0,task_type,Implementation and Verification Support
+Testing,Build/CI,-0.3641337972950669,0.7157581001357645,-0.03341103341103341,1.0,task_type,Implementation and Verification Support
+Testing,Bug Report,1.760513327036738,0.07832080988685486,0.11148264251712528,1.0,task_type,Implementation and Verification Support
+Testing,Discussion/Question,1.9764040497707704,0.04810903325412541,0.26216712580348944,1.0,task_type,Implementation and Verification Support
+Testing,Feature Request,1.097527735290744,0.2724107633060795,0.09473684210526316,1.0,task_type,Implementation and Verification Support
+Enhancement,Refactor/Cleanup,-3.1654618693165992,0.0015483695458091695,-0.2887788778877888,0.04335434728265675,task_type,Implementation and Verification Support
+Enhancement,Build/CI,-1.5795863921528854,0.11420161759722225,-0.20525514089870525,1.0,task_type,Implementation and Verification Support
+Enhancement,Bug Report,-0.6436160216038652,0.5198244583120966,-0.040423352680095594,1.0,task_type,Implementation and Verification Support
+Enhancement,Discussion/Question,0.8445866133581759,0.39834168580324203,0.11656165616561656,1.0,task_type,Implementation and Verification Support
+Enhancement,Feature Request,-0.7661499122098773,0.44358710735460916,-0.06555497655028661,1.0,task_type,Implementation and Verification Support
+Refactor/Cleanup,Build/CI,0.6636047514072863,0.5069433154563066,0.11305361305361306,1.0,task_type,Implementation and Verification Support
+Refactor/Cleanup,Bug Report,3.254656091284097,0.0011352975292999723,0.24510623476140717,0.031788330820399224,task_type,Implementation and Verification Support
+Refactor/Cleanup,Discussion/Question,2.84236162375599,0.004478066587758178,0.3939393939393939,0.125385864457229,task_type,Implementation and Verification Support
+Refactor/Cleanup,Feature Request,2.443335282646194,0.01455221081168201,0.23652312599681022,0.40746190272709626,task_type,Implementation and Verification Support
+Build/CI,Bug Report,1.368480069563389,0.17116185634938574,0.15977011494252874,1.0,task_type,Implementation and Verification Support
+Build/CI,Discussion/Question,1.8851201330666505,0.05941362044582976,0.32342657342657344,1.0,task_type,Implementation and Verification Support
+Build/CI,Feature Request,1.074734570729239,0.2824935813037408,0.14696356275303643,1.0,task_type,Implementation and Verification Support
+Bug Report,Discussion/Question,1.234645525484993,0.2169624578887408,0.1547544409613375,1.0,task_type,Implementation and Verification Support
+Bug Report,Feature Request,-0.3391845572918169,0.7344707019619381,-0.023448275862068966,1.0,task_type,Implementation and Verification Support
+Discussion/Question,Feature Request,-1.3026627719091066,0.19268991706306293,-0.18564593301435406,1.0,task_type,Implementation and Verification Support
+Documentation,Testing,-3.9999592816906744,6.335338323482098e-05,-0.28556693697538765,0.0017738947305749875,task_type,Problem Understanding and Comprehension
+Documentation,Enhancement,-0.9866677248242197,0.3238055573430558,-0.0671454469390601,1.0,task_type,Problem Understanding and Comprehension
+Documentation,Refactor/Cleanup,0.27478435954921415,0.7834819149960066,0.03147673922321809,1.0,task_type,Problem Understanding and Comprehension
+Documentation,Build/CI,-1.3544119146978442,0.17560499848329192,-0.14856446370530876,1.0,task_type,Problem Understanding and Comprehension
+Documentation,Bug Report,-7.50962551593224,5.928590951498336e-14,-0.3284442285899304,1.660005466419534e-12,task_type,Problem Understanding and Comprehension
+Documentation,Discussion/Question,-2.1416959241814637,0.032217958921308076,-0.2740076824583867,0.9021028497966261,task_type,Problem Understanding and Comprehension
+Documentation,Feature Request,-0.6167739891875869,0.5373838107353295,-0.04570051890289103,1.0,task_type,Problem Understanding and Comprehension
+Testing,Enhancement,2.49272108788452,0.012676838167995585,0.21352135213521353,0.3549514687038764,task_type,Problem Understanding and Comprehension
+Testing,Refactor/Cleanup,3.174112504584826,0.0015029542258901962,0.29935720844811753,0.042082718324925494,task_type,Problem Understanding and Comprehension
+Testing,Build/CI,0.8591781512127542,0.390242235634251,0.1048951048951049,1.0,task_type,Problem Understanding and Comprehension
+Testing,Bug Report,-0.9523557249693463,0.34091660558882886,-0.078137698827354,1.0,task_type,Problem Understanding and Comprehension
+Testing,Discussion/Question,-0.030190676878487897,0.9759149839169505,-0.013774104683195593,1.0,task_type,Problem Understanding and Comprehension
+Testing,Feature Request,2.7415661288190654,0.006114705094711903,0.24455077086656035,0.17121174265193329,task_type,Problem Understanding and Comprehension
+Enhancement,Refactor/Cleanup,0.959427119384456,0.33734361854668915,0.09480948094809481,1.0,task_type,Problem Understanding and Comprehension
+Enhancement,Build/CI,-0.7421295730927708,0.45800883362225475,-0.08758568164508758,1.0,task_type,Problem Understanding and Comprehension
+Enhancement,Bug Report,-4.151913802023133,3.297064531704308e-05,-0.26452714236940933,0.0009231780688772062,task_type,Problem Understanding and Comprehension
+Enhancement,Discussion/Question,-1.5286524478232375,0.12635062654903684,-0.20882088208820881,1.0,task_type,Problem Understanding and Comprehension
+Enhancement,Feature Request,0.2883210537347501,0.7731009925629921,0.022615945805106827,1.0,task_type,Problem Understanding and Comprehension
+Refactor/Cleanup,Build/CI,-1.360700312600249,0.173608415785234,-0.17365967365967366,1.0,task_type,Problem Understanding and Comprehension
+Refactor/Cleanup,Bug Report,-4.621117424671356,3.81678654215456e-06,-0.3407871821664925,0.00010687002318032768,task_type,Problem Understanding and Comprehension
+Refactor/Cleanup,Discussion/Question,-2.077786183985934,0.03772905690169592,-0.29201101928374656,1.0,task_type,Problem Understanding and Comprehension
+Refactor/Cleanup,Feature Request,-0.6905131771123177,0.48987152623249774,-0.0759170653907496,1.0,task_type,Problem Understanding and Comprehension
+Build/CI,Bug Report,-1.4630869362856798,0.1434435920238668,-0.15897435897435896,1.0,task_type,Problem Understanding and Comprehension
+Build/CI,Discussion/Question,-0.6781638073780035,0.49766783752750254,-0.1048951048951049,1.0,task_type,Problem Understanding and Comprehension
+Build/CI,Feature Request,0.9235597518110885,0.3557155771553584,0.10607287449392712,1.0,task_type,Problem Understanding and Comprehension
+Bug Report,Discussion/Question,0.45273085664717255,0.6507425575178059,0.05893416927899686,1.0,task_type,Problem Understanding and Comprehension
+Bug Report,Feature Request,4.413303553420813,1.0180509544710503e-05,0.28982456140350876,0.0002850542672518941,task_type,Problem Understanding and Comprehension
+Discussion/Question,Feature Request,1.6942561750081893,0.09021661442383877,0.23253588516746412,1.0,task_type,Problem Understanding and Comprehension
+Documentation,Testing,3.8574717028698706,0.00011456593761782763,0.2615948214539764,0.0032078462532991736,task_type,Project Environment and Knowledge Foundation
+Documentation,Enhancement,-0.1897074307651213,0.8495383976457667,-0.01941849114488914,1.0,task_type,Project Environment and Knowledge Foundation
+Documentation,Refactor/Cleanup,0.10135145833434787,0.9192714686129793,0.001547161758429364,1.0,task_type,Project Environment and Knowledge Foundation
+Documentation,Build/CI,-0.48633742676764957,0.6267279474952687,-0.05850487540628386,1.0,task_type,Project Environment and Knowledge Foundation
+Documentation,Bug Report,5.422420630731804,5.879732389857395e-08,0.24121741945928443,1.6463250691600706e-06,task_type,Project Environment and Knowledge Foundation
+Documentation,Discussion/Question,0.6746789385221684,0.49987976843627857,0.09106914212548016,1.0,task_type,Project Environment and Knowledge Foundation
+Documentation,Feature Request,0.9779853416213562,0.32808157397132187,0.06567828020756115,1.0,task_type,Project Environment and Knowledge Foundation
+Testing,Enhancement,-3.3387838054769796,0.0008414602552981876,-0.26652665266526654,0.023560887148349252,task_type,Project Environment and Knowledge Foundation
+Testing,Refactor/Cleanup,-2.746019507193765,0.006032317670991549,-0.24563820018365473,0.16890489478776338,task_type,Project Environment and Knowledge Foundation
+Testing,Build/CI,-2.495220527861271,0.012587887067394332,-0.31895881895881895,0.3524608378870413,task_type,Project Environment and Knowledge Foundation
+Testing,Bug Report,-0.3282374823979426,0.7427321094854109,-0.02229188436084988,1.0,task_type,Project Environment and Knowledge Foundation
+Testing,Discussion/Question,-1.2766578276100176,0.20172307637785902,-0.17998163452708907,1.0,task_type,Project Environment and Knowledge Foundation
+Testing,Feature Request,-2.3276903071736688,0.019928554203446636,-0.1923444976076555,0.5579995176965058,task_type,Project Environment and Knowledge Foundation
+Enhancement,Refactor/Cleanup,0.22635732618132623,0.8209235153397394,0.01755175517551755,1.0,task_type,Project Environment and Knowledge Foundation
+Enhancement,Build/CI,-0.35318494804841183,0.7239497914097657,-0.034653465346534656,1.0,task_type,Project Environment and Knowledge Foundation
+Enhancement,Bug Report,3.9441989693375383,8.00671608556236e-05,0.2477068396494822,0.0022418805039574607,task_type,Project Environment and Knowledge Foundation
+Enhancement,Discussion/Question,0.7280243834146283,0.4665986601987071,0.10666066606660667,1.0,task_type,Project Environment and Knowledge Foundation
+Enhancement,Feature Request,0.9647848114416293,0.33465260498846616,0.08160500260552371,1.0,task_type,Project Environment and Knowledge Foundation
+Refactor/Cleanup,Build/CI,-0.4901787541595576,0.6240074135090725,-0.055944055944055944,1.0,task_type,Project Environment and Knowledge Foundation
+Refactor/Cleanup,Bug Report,3.026653128728078,0.0024727753804640873,0.22622779519331243,0.06923771065299444,task_type,Project Environment and Knowledge Foundation
+Refactor/Cleanup,Discussion/Question,0.5502411584705431,0.5821539769162927,0.08333333333333333,1.0,task_type,Project Environment and Knowledge Foundation
+Refactor/Cleanup,Feature Request,0.636927685196558,0.5241719484512388,0.06076555023923445,1.0,task_type,Project Environment and Knowledge Foundation
+Build/CI,Bug Report,2.5425411425833686,0.01100496442726806,0.29929266136162685,0.3081390039635057,task_type,Project Environment and Knowledge Foundation
+Build/CI,Discussion/Question,0.8594175209132936,0.3901102066492066,0.1520979020979021,1.0,task_type,Project Environment and Knowledge Foundation
+Build/CI,Feature Request,0.9739288982112682,0.3300918439828706,0.12307692307692308,1.0,task_type,Project Environment and Knowledge Foundation
+Bug Report,Discussion/Question,-1.2097460329266208,0.2263763601859794,-0.158098223615465,1.0,task_type,Project Environment and Knowledge Foundation
+Bug Report,Feature Request,-2.6292427624635586,0.008557524713342923,-0.17183303085299456,0.23961069197360185,task_type,Project Environment and Knowledge Foundation
+Discussion/Question,Feature Request,-0.14115128634288873,0.8877504285448101,-0.02200956937799043,1.0,task_type,Project Environment and Knowledge Foundation
+Documentation,Testing,1.4917223382996105,0.1357719505279278,0.10588277137572913,1.0,task_type,Solution Design and Approach
+Documentation,Enhancement,-4.646483888957327,3.376404893895568e-06,-0.3110096220889695,9.453933702907591e-05,task_type,Solution Design and Approach
+Documentation,Refactor/Cleanup,-0.6022518706086883,0.5470064927855145,-0.05057618437900128,1.0,task_type,Solution Design and Approach
+Documentation,Build/CI,-1.3751027211849123,0.16909960086445075,-0.17009750812567714,1.0,task_type,Solution Design and Approach
+Documentation,Bug Report,-0.23867938632996072,0.8113542021679476,-0.010522907560304355,1.0,task_type,Solution Design and Approach
+Documentation,Discussion/Question,-0.5294915190555857,0.5964645261444366,-0.07058258642765686,1.0,task_type,Solution Design and Approach
+Documentation,Feature Request,-3.6430330275719007,0.00026944424965957836,-0.25003706449221647,0.007544438990468194,task_type,Solution Design and Approach
+Testing,Enhancement,-5.037302978828706,4.7213713094684806e-07,-0.39003900390039004,1.3219839666511746e-05,task_type,Solution Design and Approach
+Testing,Refactor/Cleanup,-1.613494994838671,0.10663700978751445,-0.15534129170492808,1.0,task_type,Solution Design and Approach
+Testing,Build/CI,-2.0686146251673274,0.038582264412909684,-0.2703962703962704,1.0,task_type,Solution Design and Approach
+Testing,Bug Report,-1.7270341676989787,0.08416152734248072,-0.11464065946824567,1.0,task_type,Solution Design and Approach
+Testing,Discussion/Question,-1.2358116177155931,0.2165285955339753,-0.17309458218549129,1.0,task_type,Solution Design and Approach
+Testing,Feature Request,-4.218596595591238,2.4582765088432268e-05,-0.33248272195640616,0.0006883174224761035,task_type,Solution Design and Approach
+Enhancement,Refactor/Cleanup,2.881078712614295,0.003963166535193574,0.27587758775877586,0.11096866298542007,task_type,Solution Design and Approach
+Enhancement,Build/CI,1.1666292303817802,0.24336013363972087,0.1782178217821782,1.0,task_type,Solution Design and Approach
+Enhancement,Bug Report,4.708835960853548,2.491354651912303e-06,0.300443837487197,6.975793025354449e-05,task_type,Solution Design and Approach
+Enhancement,Discussion/Question,1.7899464313309237,0.07346252352126581,0.25517551755175516,1.0,task_type,Solution Design and Approach
+Enhancement,Feature Request,0.7453875909456814,0.45603744333097795,0.06388744137571652,1.0,task_type,Solution Design and Approach
+Refactor/Cleanup,Build/CI,-0.8614207109372237,0.3890063732849858,-0.12121212121212122,1.0,task_type,Solution Design and Approach
+Refactor/Cleanup,Bug Report,0.48514732612499073,0.6275718432134625,0.03908045977011494,1.0,task_type,Solution Design and Approach
+Refactor/Cleanup,Discussion/Question,-0.14169300218125588,0.8873225026214127,-0.02134986225895317,1.0,task_type,Solution Design and Approach
+Refactor/Cleanup,Feature Request,-2.1809545737700002,0.029186776570993445,-0.2127591706539075,0.8172297439878164,task_type,Solution Design and Approach
+Build/CI,Bug Report,1.3053783535003616,0.191764045548243,0.15720601237842619,1.0,task_type,Solution Design and Approach
+Build/CI,Discussion/Question,0.5681222028809038,0.5699519925059242,0.0979020979020979,1.0,task_type,Solution Design and Approach
+Build/CI,Feature Request,-0.6778287291831055,0.49788029314274906,-0.11174089068825911,1.0,task_type,Solution Design and Approach
+Bug Report,Discussion/Question,-0.45290039072861094,0.6506204695748541,-0.05914315569487983,1.0,task_type,Solution Design and Approach
+Bug Report,Feature Request,-3.6518945004968706,0.00026031282957039714,-0.23932244404113734,0.00728875922797112,task_type,Solution Design and Approach
+Discussion/Question,Feature Request,-1.329656477239805,0.18363148084172942,-0.19186602870813396,1.0,task_type,Solution Design and Approach

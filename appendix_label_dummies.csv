@@ -1,0 +1,38 @@
+classification,label,success_n,success_pct,failure_n,failure_pct,diff_pp
+issue_type_classification,Bug Report,435,24.3,364,29.2,-4.9
+issue_type_classification,Build/CI,26,1.5,14,1.1,0.4
+issue_type_classification,Discussion/Question,22,1.2,25,2.0,-0.8
+issue_type_classification,Documentation,284,15.9,164,13.1,2.8
+issue_type_classification,Enhancement,101,5.6,67,5.4,0.2
+issue_type_classification,Feature Request,95,5.3,64,5.1,0.2
+issue_type_classification,Refactor/Cleanup,66,3.7,36,2.9,0.8
+issue_type_classification,Testing,99,5.5,172,13.8,-8.3
+priority_classification,Critical/High Priority,35,2.0,36,2.9,-0.9
+priority_classification,Low Priority/Long-term,143,8.0,90,7.2,0.8
+priority_classification,Medium Priority,79,4.4,48,3.8,0.6
+difficulty_classification,Advanced/Complex,4,0.2,6,0.5,-0.3
+difficulty_classification,Easy Task,1785,99.7,1240,99.4,0.3
+difficulty_classification,Medium Complexity,20,1.1,11,0.9,0.2
+impact_area_classification,Data/Backend Impact,2,0.1,3,0.2,-0.1
+impact_area_classification,Platform Impact,2,0.1,1,0.1,0.0
+impact_area_classification,UI/UX Impact,24,1.3,17,1.4,-0.1
+impact_area_classification,User Impact,13,0.7,7,0.6,0.1
+theme_classification,Accessibility,16,0.9,21,1.7,-0.8
+theme_classification,Developer Features,3,0.2,1,0.1,0.1
+theme_classification,Internationalization,6,0.3,2,0.2,0.1
+theme_classification,Performance,16,0.9,7,0.6,0.3
+theme_classification,Search,5,0.3,3,0.2,0.1
+theme_classification,Security,3,0.2,5,0.4,-0.2
+theme_classification,User Features,19,1.1,12,1.0,0.1
+status_classification,In Progress,42,2.3,17,1.4,0.9
+status_classification,Needs Attention,109,6.1,57,4.6,1.5
+status_classification,Resolved/Closed,6,0.3,8,0.6,-0.3
+technology_classification,Backend,64,3.6,45,3.6,0.0
+technology_classification,C++,14,0.8,6,0.5,0.3
+technology_classification,Data Processing,124,6.9,68,5.4,1.5
+technology_classification,Data Science,131,7.3,141,11.3,-4.0
+technology_classification,Frontend,288,16.1,169,13.5,2.6
+technology_classification,Game Module,126,7.0,116,9.3,-2.3
+technology_classification,JavaScript/TypeScript,103,5.8,15,1.2,4.6
+technology_classification,Platform/Infrastructure,314,17.5,137,11.0,6.5
+technology_classification,Python,66,3.7,73,5.8,-2.1

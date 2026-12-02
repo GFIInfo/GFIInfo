@@ -1,0 +1,11 @@
+Attribute,Category,Test,Statistic,df,p_value,n,p_corrected
+task_type,Technical Implementation Guidance,Frequency (Kruskal-Wallis),10.757719347121377,7,0.1495418896593334,1128,1.0
+task_type,Testing and Verification,Frequency (Kruskal-Wallis),67.93705878710618,7,3.854286573964254e-12,1128,3.854286573964254e-11
+task_type,Expected Behavior and Scope,Frequency (Kruskal-Wallis),7.956438051378135,7,0.3364508400042358,1128,1.0
+task_type,Context and Root Cause Analysis,Frequency (Kruskal-Wallis),31.338863274599607,7,5.383381295977226e-05,1128,0.0005383381295977226
+task_type,Problem Reproduction and Validation,Frequency (Kruskal-Wallis),118.31372166680141,7,1.719351500007111e-22,1128,1.719351500007111e-21
+domain,Technical Implementation Guidance,Frequency (Kruskal-Wallis),113.31149869774802,8,7.934025539305504e-21,1230,7.934025539305504e-20
+domain,Testing and Verification,Frequency (Kruskal-Wallis),89.04971717580328,8,7.249892397649015e-16,1230,7.249892397649016e-15
+domain,Expected Behavior and Scope,Frequency (Kruskal-Wallis),39.487905601934266,8,3.989766024049866e-06,1230,3.989766024049867e-05
+domain,Context and Root Cause Analysis,Frequency (Kruskal-Wallis),77.11286164917644,8,1.8599478681922625e-13,1230,1.8599478681922627e-12
+domain,Problem Reproduction and Validation,Frequency (Kruskal-Wallis),34.355743102689146,8,3.501800807767595e-05,1230,0.0003501800807767595
